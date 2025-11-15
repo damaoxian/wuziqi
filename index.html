@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>五子棋游戏</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>五子棋游戏</h1>
+        
+        <div class="game-controls">
+            <div class="difficulty-selector">
+                <label>选择难度：</label>
+                <select id="difficulty">
+                    <option value="easy">简单</option>
+                    <option value="medium" selected>中等</option>
+                    <option value="hard">困难</option>
+                </select>
+                <button id="newGame">新游戏</button>
+            </div>
+            
+            <div class="game-info">
+                <div id="status">请选择难度后开始游戏</div>
+                <div id="currentPlayer">当前玩家: 黑棋</div>
+            </div>
+        </div>
+        
+        <div class="board-container">
+            <canvas id="board" width="600" height="600"></canvas>
+        </div>
+        
+        <div class="rules">
+            <h3>游戏规则：</h3>
+            <p>黑棋先行，双方轮流在棋盘上落子，先在横、竖、斜任意方向连成五子的一方获胜。</p>
+        </div>
+    </div>
+    
+    <script src="game.js"></script>
+</body>
+</html>
+
